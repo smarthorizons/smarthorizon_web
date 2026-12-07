@@ -2,6 +2,14 @@
   "privacy_policy": {
     "versions": [
       {
+        "version": "2026-12-03",
+        "date": "2026-12-03T10:00:00Z",
+        "url": "https://www.smarthorizon.co/legal/dietify/versions/privacy/2026-12-03.html",
+        "changes_summary": "Recipes are now adapted by an AI service from OpenAI, next to Google's, which still reads them. The app asks again before anything is sent. Our contact email is now sanofork.support@smarthorizon.co.",
+        "is_material_change": true,
+        "requires_reacceptance": false
+      },
+      {
         "version": "2026-11-23",
         "date": "2026-11-23T10:00:00Z",
         "url": "https://www.smarthorizon.co/legal/dietify/versions/privacy/2026-11-23.html",
@@ -34,11 +42,19 @@
         "requires_reacceptance": false
       }
     ],
-    "current_version": "2026-11-23",
+    "current_version": "2026-12-03",
     "current_url": "https://www.smarthorizon.co/legal/dietify/privacy-policy/"
   },
   "terms_of_service": {
     "versions": [
+      {
+        "version": "2026-12-07",
+        "date": "2026-12-07T10:00:00Z",
+        "url": "https://www.smarthorizon.co/legal/dietify/versions/terms/2026-12-07.html",
+        "changes_summary": "Our contact email is now sanofork.support@smarthorizon.co, and section 7 describes the Premium preview, a few days of Premium features at no cost, once per account. Nothing else changes.",
+        "is_material_change": false,
+        "requires_reacceptance": false
+      },
       {
         "version": "2026-11-22",
         "date": "2026-11-22T10:00:00Z",
@@ -56,7 +72,7 @@
         "requires_reacceptance": false
       }
     ],
-    "current_version": "2026-11-22",
+    "current_version": "2026-12-07",
     "current_url": "https://www.smarthorizon.co/legal/dietify/terms-of-service/"
   }
 }
