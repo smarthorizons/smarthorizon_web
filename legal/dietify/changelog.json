@@ -2,6 +2,14 @@
   "privacy_policy": {
     "versions": [
       {
+        "version": "2026-12-10",
+        "date": "2026-12-10T10:00:00Z",
+        "url": "https://www.smarthorizon.co/legal/dietify/versions/privacy/2026-12-10.html",
+        "changes_summary": "Our website can suggest its page in your browser's language, and remembers in your browser the language you pick or that you closed the suggestion.",
+        "is_material_change": false,
+        "requires_reacceptance": false
+      },
+      {
         "version": "2026-12-03",
         "date": "2026-12-03T10:00:00Z",
         "url": "https://www.smarthorizon.co/legal/dietify/versions/privacy/2026-12-03.html",
@@ -42,7 +50,7 @@
         "requires_reacceptance": false
       }
     ],
-    "current_version": "2026-12-03",
+    "current_version": "2026-12-10",
     "current_url": "https://www.smarthorizon.co/legal/dietify/privacy-policy/"
   },
   "terms_of_service": {
