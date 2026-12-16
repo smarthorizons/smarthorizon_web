@@ -159,6 +159,70 @@
       "version": "1.0.0"
     },
     {
+      "slug": "masjidnexus",
+      "name_en": "MasjidNexus",
+      "name_ar": "MasjidNexus",
+      "store_name": "MasjidNexus: Prayer Times",
+      "website": {
+        "label": "masjidnexus.com",
+        "url_en": "https://masjidnexus.com/en/",
+        "url_ar": "https://masjidnexus.com/ar/"
+      },
+      "tagline_en": "Your masjid's own adhan and iqama times.",
+      "tagline_ar": "أوقات الأذان والإقامة في مسجدك.",
+      "description_en": "MasjidNexus shows the adhan and iqama times your masjid sets, with its Jumu'ah, announcements and events. Free, with no ads and no account.",
+      "description_ar": "يعرض MasjidNexus أوقات الأذان والإقامة التي يحددها مسجدك، مع صلاة الجمعة والإعلانات والأنشطة. مجاني، دون إعلانات ودون حساب.",
+      "summary_en": "Know exactly when your masjid prays. MasjidNexus shows the adhan and iqama times your masjid sets, not just calculated prayer times, along with its Jumu'ah, announcements and events.",
+      "summary_ar": "اعرف متى يصلّي مسجدك بالضبط. يعرض MasjidNexus أوقات الأذان والإقامة التي يحددها مسجدك، لا مواقيت الصلاة المحسوبة فقط، مع صلاة الجمعة والإعلانات والأنشطة.",
+      "about_more_en": [
+        "For masjids, MasjidNexus is also the prayer times display on their TV screens, and the admin portal where they set their times and announcements once for every screen and phone. See how it works at <a href=\"https://masjidnexus.com/en/\">masjidnexus.com</a>."
+      ],
+      "about_more_ar": [
+        "وللمساجد، MasjidNexus هو أيضًا شاشة مواقيت الصلاة على التلفاز، وبوابة الإدارة التي يضبط فيها المسجد مواقيته وإعلاناته مرة واحدة لكل الشاشات والهواتف. تعرّف على طريقة عمله على <a href=\"https://masjidnexus.com/ar/\">masjidnexus.com</a>."
+      ],
+      "features_en": [
+        "Adhan and iqama times set by your masjid",
+        "A countdown to the next prayer, then to its iqama",
+        "Adhan alerts for the prayers you choose",
+        "Your masjid's announcements, activities and lectures",
+        "Widgets, and apps for Apple Watch and Wear OS",
+        "37 languages, with no ads and no account"
+      ],
+      "features_ar": [
+        "أوقات الأذان والإقامة كما يحددها مسجدك",
+        "عدّ تنازلي للصلاة القادمة ثم لإقامتها",
+        "تنبيهات الأذان للصلوات التي تختارها",
+        "إعلانات مسجدك وأنشطته ومحاضراته",
+        "أدوات للشاشة، وتطبيق لـ Apple Watch و Wear OS",
+        "37 لغة، دون إعلانات ودون حساب"
+      ],
+      "category_en": "Lifestyle",
+      "category_ar": "نمط الحياة",
+      "ios_id": "6841293426",
+      "android_id": "co.smarthorizon.prayers.congregation",
+      "legal_slug": "masjidnexus",
+      "legal_urls": {
+        "privacy": "/legal/masjidnexus/privacy-policy/",
+        "terms": "/legal/masjidnexus/terms-of-service/",
+        "changelog": "/legal/masjidnexus/changelog.html"
+      },
+      "has_terms": true,
+      "rating": 0,
+      "rating_count": 0,
+      "screenshots": 5,
+      "screenshot_alts_en": [
+        "Never miss the iqama: your masjid's own adhan and iqama times",
+        "An adhan alert for every prayer: choose the prayers, the sound and the reminders",
+        "Your masjid's news in one place: announcements, activities and lectures",
+        "Everything about your masjid: directions, facilities and opening hours",
+        "Find your masjid: nearby, by city, or by its Masjid ID"
+      ],
+      "released": "2026-12-12",
+      "accent": "#185FA5",
+      "last_updated": "2026-12-12",
+      "version": "1.0.0"
+    },
+    {
       "slug": "dietify",
       "name_en": "Dietify",
       "name_ar": "Dietify",

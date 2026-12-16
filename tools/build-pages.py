@@ -301,8 +301,8 @@ SERVICES = [
         "icon": svg('<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18.5h2"/>'),
         "en_t": "Mobile development",
         "ar_t": "تطوير تطبيقات الجوال",
-        "en_d": "Cross-platform iOS and Android apps with native integrations, background processing and offline-first architecture &mdash; so the app still works on a weak connection. Four of our own apps have been through this whole process, from first sketch to a live store listing.",
-        "ar_d": "تطبيقات iOS و Android متعددة المنصات مع تكاملات أصلية، ومعالجة في الخلفية، وبنية تعمل دون اتصال أولاً &mdash; ليواصل التطبيق عمله على شبكة ضعيفة. مررنا بأربعة من تطبيقاتنا عبر هذه الرحلة كاملة، من الفكرة الأولى حتى النشر في المتاجر.",
+        "en_d": "Cross-platform iOS and Android apps with native integrations, background processing and offline-first architecture &mdash; so the app still works on a weak connection. Six of our own apps have been through this whole process, from first sketch to a live store listing.",
+        "ar_d": "تطبيقات iOS و Android متعددة المنصات مع تكاملات أصلية، ومعالجة في الخلفية، وبنية تعمل دون اتصال أولاً &mdash; ليواصل التطبيق عمله على شبكة ضعيفة. مررنا بستة من تطبيقاتنا عبر هذه الرحلة كاملة، من الفكرة الأولى حتى النشر في المتاجر.",
     },
     {
         "icon": svg('<ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>'),
@@ -436,8 +436,8 @@ def build_index():
       <span class="eyebrow">{L("Software engineering studio", "استوديو هندسة برمجيات")}</span>
       {L("Software engineering for mobile, web and SaaS.",
          "هندسة برمجيات للجوال والويب والبرمجيات كخدمة.", tag="h1")}
-      {L("Smart Horizon designs, builds and maintains production software: native and cross-platform applications, web platforms, and the APIs and cloud infrastructure behind them. Our own four applications have been downloaded more than " + f"{installs:,}" + " times, and are held to the same standard as the work we deliver for clients.",
-         "تصمم الأفق الذكي وتبني وتصون برمجيات إنتاجية: تطبيقات أصلية ومتعددة المنصات، ومنصات ويب، وواجهات البرمجة والبنية السحابية التي تقف خلفها. جرى تنزيل تطبيقاتنا الأربعة أكثر من " + f"{installs:,}" + " مرة، وتخضع للمعيار نفسه الذي نطبقه على ما ننفذه لعملائنا.",
+      {L("Smart Horizon designs, builds and maintains production software: native and cross-platform applications, web platforms, and the APIs and cloud infrastructure behind them. Our own applications have been downloaded more than " + f"{installs:,}" + " times, and are held to the same standard as the work we deliver for clients.",
+         "تصمم الأفق الذكي وتبني وتصون برمجيات إنتاجية: تطبيقات أصلية ومتعددة المنصات، ومنصات ويب، وواجهات البرمجة والبنية السحابية التي تقف خلفها. جرى تنزيل تطبيقاتنا أكثر من " + f"{installs:,}" + " مرة، وتخضع للمعيار نفسه الذي نطبقه على ما ننفذه لعملائنا.",
          tag="p", cls="lede")}
       <div class="btn-row">
         <a class="btn btn--primary" href="#apps">{L("Explore our apps", "استعرض تطبيقاتنا")}</a>
@@ -514,7 +514,7 @@ def build_index():
       <div class="card">
         {L("At a glance", "لمحة سريعة", tag="h3")}
         <ul class="feature-list feature-list--glance">
-          <li>{ICON_CHECK}{L("Four apps live on the App Store and Google Play", "أربعة تطبيقات منشورة على App Store و Google Play")}</li>
+          <li>{ICON_CHECK}{L("Six apps live on the App Store and Google Play", "ستة تطبيقات منشورة على App Store و Google Play")}</li>
           <li>{ICON_CHECK}{L("More than " + f"{installs:,}" + " downloads to date", "أكثر من " + f"{installs:,}" + " تنزيل حتى اليوم")}</li>
           <li>{ICON_CHECK}{L(f"Rated {best['rating']:.1f} out of 5 from {best['rating_count']:,} ratings", f"تقييم {best['rating']:.1f} من 5 بناءً على {best['rating_count']:,} تقييم")}</li>
           <li>{ICON_CHECK}{L(f"Publishing our own apps since {oldest_year}", f"ننشر تطبيقاتنا الخاصة منذ عام {oldest_year}")}</li>
@@ -599,6 +599,8 @@ def build_apps_index():
 #                       -> a section with id="support" (/apps/<slug>/#support)
 #   legal_urls          {privacy, terms, changelog, delete_account}
 #   store_name          the name in the stores, if it differs (JSON-LD)
+#   website             {label, url_en, url_ar}  the app's own site: a link at
+#                       the top of the page, and "sameAs" in the JSON-LD
 #   description_en/_ar  meta description (default: summary cut at 180)
 #   screenshot_alts_en  alt text per screenshot (default: "<name> screenshot N")
 
@@ -762,6 +764,9 @@ def build_app_page(app):
         "author": {"@type": "Organization", "name": "Smart Horizon"},
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
     }
+    site = app.get("website")
+    if site:
+        ld["sameAs"] = [site["url_en"], ios_url(app), play_url(app)]
     if (app.get("rating_count") or 0) >= 50:
         ld["aggregateRating"] = {
             "@type": "AggregateRating",
@@ -784,6 +789,9 @@ def build_app_page(app):
     hero_support = (f'''
         <p class="legal-links" style="margin-block-start:14px"><a href="#support">{L("Help and support", "المساعدة والدعم")}</a> &nbsp;&middot;&nbsp; <a href="mailto:{support['email']}">{support['email']}</a></p>'''
                     if support else "")
+    hero_website = (f'''
+        <p class="legal-links" style="margin-block-start:14px">{L(f'<a href="{site["url_en"]}">{site["label"]}</a>', f'<a href="{site["url_ar"]}">{site["label"]}</a>')}</p>'''
+                    if site else "")
 
     html = head(
         f'{app["name_en"]} — Smart Horizon',
@@ -811,7 +819,7 @@ def build_app_page(app):
         </div>
         <div style="margin-block-start:18px">
 {stores(app)}
-        </div>{hero_support}
+        </div>{hero_website}{hero_support}
       </div>
     </div>
   </div>
