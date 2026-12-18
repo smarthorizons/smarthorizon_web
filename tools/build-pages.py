@@ -45,7 +45,7 @@ def play_url(app):
 def legal_url(app, kind):
     """Path of an app's legal page. Older apps use flat .html files under
     /legal/<slug>/; an app can point elsewhere with "legal_urls" in
-    data/apps.json (Dietify's pages are folders, e.g. /privacy-policy/).
+    data/apps.json (SanoFork's pages are folders, e.g. /privacy-policy/).
     There, null means the app has no such page, and {"en": ..., "ar": ...}
     gives each language its own address."""
     defaults = {
@@ -807,12 +807,16 @@ def build_app_page(app):
         for en, ar in zip(app.get("about_more_en", []), app.get("about_more_ar", [])))
 
     support = app.get("support")
-    hero_support = (f'''
-        <p class="legal-links" style="margin-block-start:14px"><a href="#support">{L("Help and support", "المساعدة والدعم")}</a> &nbsp;&middot;&nbsp; <a href="mailto:{support['email']}">{support['email']}</a></p>'''
-                    if support else "")
-    hero_website = (f'''
-        <p class="legal-links" style="margin-block-start:14px">{L(f'<a href="{site["url_en"]}">{site["label"]}</a>', f'<a href="{site["url_ar"]}">{site["label"]}</a>')}</p>'''
-                    if site else "")
+    hero_links = []
+    if site:
+        en, ar = (f'<a href="{site[k]}">{site["label"]}</a>' for k in ("url_en", "url_ar"))
+        hero_links.append(en if en == ar else L(en, ar))
+    if support:
+        hero_links.append(f'<a href="#support">{L("Help and support", "المساعدة والدعم")}</a>')
+        hero_links.append(f'<a href="mailto:{support["email"]}">{support["email"]}</a>')
+    hero_links = ('''
+        <p class="legal-links" style="margin-block-start:14px">''' + " &nbsp;&middot;&nbsp; ".join(hero_links) + "</p>"
+                  if hero_links else "")
 
     html = head(
         f'{app["name_en"]} — Smart Horizon',
@@ -840,7 +844,7 @@ def build_app_page(app):
         </div>
         <div style="margin-block-start:18px">
 {stores(app)}
-        </div>{hero_website}{hero_support}
+        </div>{hero_links}
       </div>
     </div>
   </div>

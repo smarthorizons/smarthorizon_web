@@ -375,22 +375,27 @@
     },
     {
       "slug": "dietify",
-      "name_en": "Dietify",
-      "name_ar": "Dietify",
-      "store_name": "Dietify AI",
+      "name_en": "SanoFork",
+      "name_ar": "SanoFork",
+      "store_name": "SanoFork: AI Healthy Recipes",
+      "website": {
+        "label": "sanofork.app",
+        "url_en": "https://sanofork.app/",
+        "url_ar": "https://sanofork.app/"
+      },
       "tagline_en": "Make any recipe fit your diet.",
       "tagline_ar": "اجعل أي وصفة تناسب نظامك الغذائي.",
-      "description_en": "Dietify turns any recipe into a version that fits your diet. Add it from a photo, a link, a video, your voice or text, and see every swap and why.",
-      "description_ar": "يحوّل Dietify أي وصفة إلى نسخة تناسب نظامك الغذائي. أضفها من صورة أو رابط أو فيديو أو بصوتك أو نصًا، وشاهد كل استبدال وسببه.",
-      "summary_en": "Love a recipe that doesn't fit your diet? Dietify turns any recipe into a version made for you. Snap a cookbook page, paste a link, or just say it out loud. Dietify swaps the ingredients that don't fit, keeps what makes the dish delicious, and shows you every change next to the original.",
-      "summary_ar": "هل وجدت وصفة شهية لكنها لا تناسب نظامك الغذائي؟ يحوّل Dietify أي وصفة إلى نسخة مصممة لك. صوّر صفحة من كتاب الطبخ، أو الصق رابطًا، أو قل الوصفة بصوتك. يستبدل Dietify المكونات التي لا تناسبك، ويحافظ على ما يجعل الطبق لذيذًا، ويعرض لك كل تغيير بجانب الوصفة الأصلية.",
+      "description_en": "SanoFork turns any recipe into a version that fits your diet. Add it from a photo, a link, a video, your voice or text, and see every swap and why.",
+      "description_ar": "يحوّل SanoFork أي وصفة إلى نسخة تناسب نظامك الغذائي. أضفها من صورة أو رابط أو فيديو أو بصوتك أو نصًا، وشاهد كل استبدال وسببه.",
+      "summary_en": "Love a recipe that doesn't fit your diet? SanoFork turns any recipe into a version made for you. Snap a cookbook page, paste a link, or just say it out loud. SanoFork swaps the ingredients that don't fit, keeps what makes the dish delicious, and shows you every change next to the original.",
+      "summary_ar": "هل وجدت وصفة شهية لكنها لا تناسب نظامك الغذائي؟ يحوّل SanoFork أي وصفة إلى نسخة مصممة لك. صوّر صفحة من كتاب الطبخ، أو الصق رابطًا، أو قل الوصفة بصوتك. يستبدل SanoFork المكونات التي لا تناسبك، ويحافظ على ما يجعل الطبق لذيذًا، ويعرض لك كل تغيير بجانب الوصفة الأصلية.",
       "about_more_en": [
-        "Recipes come out in your language, whatever language the original was in: Dietify speaks 28 languages. Every recipe stays in My recipes, with categories, your own notes and how often you've cooked it.",
-        "In the App Store and Google Play, look for Dietify AI."
+        "Recipes come out in your language, whatever language the original was in: SanoFork speaks 28 languages. Every recipe stays in My recipes, with categories, your own notes and how often you've cooked it.",
+        "In the App Store and Google Play, look for SanoFork. More at <a href=\"https://sanofork.app/\">sanofork.app</a>."
       ],
       "about_more_ar": [
-        "تصلك الوصفات بلغة التطبيق أيًّا كانت لغة الوصفة الأصلية، إذ يتحدث Dietify بـ 28 لغة. وتبقى كل وصفة في «وصفاتي» مع التصنيفات وملاحظاتك الخاصة وعدد مرات طبخها.",
-        "ابحث عنه في App Store و Google Play باسم Dietify AI."
+        "تصلك الوصفات بلغة التطبيق أيًّا كانت لغة الوصفة الأصلية، إذ يتحدث SanoFork بـ 28 لغة. وتبقى كل وصفة في «وصفاتي» مع التصنيفات وملاحظاتك الخاصة وعدد مرات طبخها.",
+        "ابحث عنه في App Store و Google Play باسم SanoFork. والمزيد على <a href=\"https://sanofork.app/\">sanofork.app</a>."
       ],
       "features_en": [
         "Add recipes from photos, links, videos, your voice or text",
@@ -453,8 +458,8 @@
             "ar_d": "اختر مسببات الحساسية لديك من بين 15، منها الغلوتين والحليب والبيض والفول السوداني والمكسرات والصويا والسمسم والسمك والقشريات. يعيد فحص أمان قائم على قواعد ثابتة التحقق من كل وصفة معدّلة، وتعرض كل وصفة قائمة «يحتوي على» بمسببات الحساسية فيها."
           }
         ],
-        "note_en": "Dietify adapts recipes for your diet. It is a helpful tool, not medical advice, and it can't promise a recipe is safe for you. Always check labels, especially for allergies. Dietify is for adults 18 and over.",
-        "note_ar": "يكيّف Dietify الوصفات لتناسب نظامك الغذائي. إنه أداة مساعدة وليس استشارة طبية، ولا يستطيع أن يعدك بأن الوصفة آمنة لك. تحقق دائمًا من الملصقات، خاصة إذا كانت لديك حساسية. Dietify مخصص للبالغين من عمر 18 عامًا فأكثر."
+        "note_en": "SanoFork adapts recipes for your diet. It is a helpful tool, not medical advice, and it can't promise a recipe is safe for you. Always check labels, especially for allergies. SanoFork is for adults 18 and over.",
+        "note_ar": "يكيّف SanoFork الوصفات لتناسب نظامك الغذائي. إنه أداة مساعدة وليس استشارة طبية، ولا يستطيع أن يعدك بأن الوصفة آمنة لك. تحقق دائمًا من الملصقات، خاصة إذا كانت لديك حساسية. SanoFork مخصص للبالغين من عمر 18 عامًا فأكثر."
       },
       "plans": {
         "title_en": "Free and Premium",
@@ -465,8 +470,8 @@
           {
             "en_t": "Free",
             "ar_t": "مجاني",
-            "en_d": "Try Dietify at no cost.",
-            "ar_d": "جرّب Dietify دون أي تكلفة.",
+            "en_d": "Try SanoFork at no cost.",
+            "ar_d": "جرّب SanoFork دون أي تكلفة.",
             "features_en": [
               "3 recipe adaptations in total",
               "The low-calorie or vegan diet, and 1 allergen",
@@ -528,14 +533,14 @@
           {
             "en_q": "I have Premium, but the app shows Free",
             "ar_q": "اشتركت في Premium لكن التطبيق يعرض الخطة المجانية",
-            "en_a": "Open Profile &amp; settings › Plan › Restore purchases, using the same App Store or Google Play account you paid with. On a new phone, sign in to your Dietify account to get your recipes back.",
-            "ar_a": "افتح الملف الشخصي والإعدادات › الخطة › استعادة المشتريات، باستخدام حساب App Store أو Google Play نفسه الذي دفعت به. وعلى هاتف جديد، سجّل الدخول إلى حسابك في Dietify لتستعيد وصفاتك."
+            "en_a": "Open Profile &amp; settings › Plan › Restore purchases, using the same App Store or Google Play account you paid with. On a new phone, sign in to your SanoFork account to get your recipes back.",
+            "ar_a": "افتح الملف الشخصي والإعدادات › الخطة › استعادة المشتريات، باستخدام حساب App Store أو Google Play نفسه الذي دفعت به. وعلى هاتف جديد، سجّل الدخول إلى حسابك في SanoFork لتستعيد وصفاتك."
           },
           {
             "en_q": "A link or video didn't work",
             "ar_q": "لم ينجح رابط أو فيديو",
-            "en_a": "Some posts are private or can't be read. If a video link can't be read, Dietify asks you for the video file instead. You can also add the recipe from screenshots or typed text. Tell us which link failed and we'll look into it.",
-            "ar_a": "بعض المنشورات خاصة أو لا يمكن قراءتها. إذا تعذّرت قراءة رابط فيديو، يطلب منك Dietify ملف الفيديو بدلًا منه. ويمكنك أيضًا إضافة الوصفة من لقطات الشاشة أو نص مكتوب. أخبرنا بالرابط الذي لم ينجح وسنتحقق منه."
+            "en_a": "Some posts are private or can't be read. If a video link can't be read, SanoFork asks you for the video file instead. You can also add the recipe from screenshots or typed text. Tell us which link failed and we'll look into it.",
+            "ar_a": "بعض المنشورات خاصة أو لا يمكن قراءتها. إذا تعذّرت قراءة رابط فيديو، يطلب منك SanoFork ملف الفيديو بدلًا منه. ويمكنك أيضًا إضافة الوصفة من لقطات الشاشة أو نص مكتوب. أخبرنا بالرابط الذي لم ينجح وسنتحقق منه."
           },
           {
             "en_q": "A recipe came out wrong",
@@ -561,20 +566,20 @@
       "rating_count": 0,
       "screenshots": 9,
       "screenshot_alts_en": [
-        "Make any recipe fit your diet: a creamy garlic fettuccine adapted to low-carb, with calories and net carbs per serving",
-        "Saw it in a video? Share it to Dietify from your phone's share sheet",
+        "Make any recipe fit your diet: a creamy garlic fettuccine made high-protein, from 912 to 651 kcal per serving",
+        "Saw it in a video? Share it to SanoFork from your phone's share sheet",
         "Snap it, paste it, or say it: add a recipe from cookbook pages, a link, a video, your voice or text",
         "See every swap, and why: your version right next to the original",
         "Nutrition you can check: values per serving from public food databases",
         "Allergies, taken seriously: 15 allergens and a safety check on every recipe",
         "Cook hands-free: Cook mode shows one step at a time and reads it aloud",
         "One smart grocery list: items merged from your recipes and sorted by aisle",
-        "Any recipe, in your language: Dietify speaks 28 languages"
+        "Any recipe, in your language: SanoFork speaks 28 languages"
       ],
-      "released": null,
+      "released": "2026-11-07",
       "accent": "#237A3B",
-      "last_updated": null,
-      "version": null
+      "last_updated": "2026-12-08",
+      "version": "1.0.3"
     },
     {
       "slug": "al-taif",
