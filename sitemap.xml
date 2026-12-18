@@ -41,6 +41,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.smarthorizon.co/apps/al-taif/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.smarthorizon.co/legal/prayer-timer/privacy-policy.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
@@ -67,6 +72,11 @@
   </url>
   <url>
     <loc>https://www.smarthorizon.co/legal/dietify/privacy-policy/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.smarthorizon.co/legal/education-app/privacy-policy/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>

@@ -424,6 +424,111 @@
       "accent": "#237A3B",
       "last_updated": null,
       "version": null
+    },
+    {
+      "slug": "al-taif",
+      "name_en": "Al-Taif",
+      "name_ar": "الطيف",
+      "store_name": "الطيف – الفيزياء التفاعلية",
+      "tagline_en": "Physics for Grades 11 and 12, in Arabic.",
+      "tagline_ar": "الفيزياء للصفين الحادي عشر والثاني عشر بمنهج سلطنة عُمان.",
+      "description_en": "Al-Taif is a physics app for Grades 11 and 12 in Oman: lessons, videos, practice questions, exams marked instantly by AI, and formulas, in a fully Arabic interface.",
+      "description_ar": "الطيف تطبيق لتعلّم الفيزياء للصفين الحادي عشر والثاني عشر بمنهج سلطنة عُمان: شرح وفيديو وتمارين واختبارات تُصحَّح فورًا بالذكاء الاصطناعي ومعادلات.",
+      "summary_en": "Everything a student needs for the Oman physics curriculum, in one app. Al-Taif gives every lesson a clear explanation and a video, practice questions at graded difficulty, and unit and semester exams that are marked instantly by AI, with feedback on each answer. It runs on phones and tablets, with an interface entirely in Arabic.",
+      "summary_ar": "كل ما يحتاجه الطالب لمنهج الفيزياء في سلطنة عُمان في تطبيق واحد. يقدّم الطيف لكل درس شرحًا واضحًا وفيديو، وتمارين متدرجة الصعوبة، واختبارات للوحدات وللفصل كاملًا تُصحَّح فورًا بالذكاء الاصطناعي مع ملاحظات على كل إجابة. يعمل على الهاتف والجهاز اللوحي بواجهة عربية بالكامل.",
+      "about_more_en": [
+        "Write your answers by hand, on the question itself or on a separate whiteboard for each lesson, and highlight and annotate the explanation with a stylus or your finger.",
+        "Al-Taif follows the physics curriculum for Grade 11 and Grade 12 (General Education Diploma) in the Sultanate of Oman. No account is needed."
+      ],
+      "about_more_ar": [
+        "اكتب إجاباتك بخط يدك على السؤال نفسه أو على لوحة مستقلة لكل درس، وظلّل الشرح ودوّن ملاحظاتك بالقلم أو بإصبعك.",
+        "يتبع الطيف منهج الفيزياء للصفين الحادي عشر والثاني عشر (دبلوم التعليم العام) في سلطنة عُمان، ولا يحتاج إلى إنشاء حساب."
+      ],
+      "features_en": [
+        "A clear explanation for every lesson, with highlighting and handwritten notes",
+        "Video lessons with adjustable playback speed",
+        "Practice questions graded by difficulty, with space to write your answer by hand",
+        "Unit and semester exams with a timer, marked instantly by AI",
+        "A separate whiteboard for each lesson",
+        "All the formulas in one place, organised by lesson",
+        "Progress tracking: study streaks, completed lessons and exam eligibility",
+        "Light and dark themes, a daily reminder, and lessons you can download"
+      ],
+      "features_ar": [
+        "شرح واضح لكل درس مع التظليل والملاحظات بخط اليد",
+        "فيديوهات شرح مع التحكم بسرعة التشغيل",
+        "تمارين متدرجة الصعوبة مع مساحة للحل بخط يدك",
+        "اختبارات للوحدات وللفصل كاملًا بمؤقت، تُصحَّح فورًا بالذكاء الاصطناعي",
+        "لوحة مستقلة لكل درس",
+        "القوانين والمعادلات في مكان واحد مرتبة حسب الدروس",
+        "متابعة التقدم: أيام الدراسة المتتالية والدروس المكتملة والتأهل للاختبارات",
+        "مظهر فاتح وداكن، وتذكير يومي بالمذاكرة، وتنزيل الدروس للاستخدام لاحقًا"
+      ],
+      "plans": {
+        "title_en": "Try it, then subscribe by semester",
+        "title_ar": "جرّبه ثم اشترك بحسب الفصل",
+        "items": [
+          {
+            "en_t": "To try the app",
+            "ar_t": "للتعرّف على التطبيق",
+            "en_d": "Look around before you subscribe.",
+            "ar_d": "تعرّف على التطبيق قبل الاشتراك.",
+            "features_en": [
+              "One lesson in every semester",
+              "Two unit exams"
+            ],
+            "features_ar": [
+              "درس تجريبي واحد في كل فصل",
+              "اختباران للوحدات"
+            ]
+          },
+          {
+            "en_t": "Semester subscription",
+            "ar_t": "اشتراك الفصل الدراسي",
+            "en_d": "Unlocks every lesson of one semester of one grade, bought inside the app.",
+            "ar_d": "يفتح جميع دروس فصل دراسي واحد من صف واحد، ويُشترى من داخل التطبيق.",
+            "features_en": [
+              "6 months for a single payment",
+              "No automatic renewal: access ends on its own, and you can subscribe again"
+            ],
+            "features_ar": [
+              "٦ أشهر بدفعة واحدة",
+              "بدون تجديد تلقائي: ينتهي الوصول تلقائيًا ويمكنك الاشتراك من جديد"
+            ]
+          }
+        ],
+        "note_en": "Prices are shown in the App Store or Google Play before you buy. Payment is made through the store account you downloaded the app with.",
+        "note_ar": "تظهر الأسعار في App Store أو Google Play قبل الشراء، وتُدفع الرسوم عبر حساب المتجر الذي نزّلت منه التطبيق."
+      },
+      "category_en": "Education",
+      "category_ar": "تعليم",
+      "ios_id": "6774903994",
+      "android_id": "co.smarthorizon.education",
+      "legal_slug": "education-app",
+      "legal_urls": {
+        "privacy": "/legal/education-app/privacy-policy/",
+        "terms": "/legal/education-app/terms-of-service/",
+        "changelog": "/legal/education-app/changelog.html"
+      },
+      "has_terms": true,
+      "rating": 5.0,
+      "rating_count": 4,
+      "screenshots": 8,
+      "screenshot_alts_en": [
+        "Physics for Grades 11 and 12: your lessons, study streak and exam practice on the home screen",
+        "A clear explanation for every lesson, with highlighting and notes in your own handwriting",
+        "Video lessons for every topic, with adjustable playback speed",
+        "Practice questions graded by difficulty, with space to write your answer by hand",
+        "A separate whiteboard for each lesson to solve problems and draw",
+        "Exams that mirror the real thing, marked instantly by AI with feedback on every answer",
+        "Track your progress: study days, completed lessons and the units you are ready to be examined on",
+        "All the formulas in one place, organised by lesson"
+      ],
+      "released": "2026-09-23",
+      "accent": "#0D7377",
+      "play_downloads": "500+",
+      "last_updated": "2026-10-11",
+      "version": "1.0.2"
     }
   ],
   "_play_data_fetched": "2026-09-08"

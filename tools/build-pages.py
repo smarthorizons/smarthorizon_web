@@ -301,8 +301,8 @@ SERVICES = [
         "icon": svg('<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18.5h2"/>'),
         "en_t": "Mobile development",
         "ar_t": "تطوير تطبيقات الجوال",
-        "en_d": "Cross-platform iOS and Android apps with native integrations, background processing and offline-first architecture &mdash; so the app still works on a weak connection. Six of our own apps have been through this whole process, from first sketch to a live store listing.",
-        "ar_d": "تطبيقات iOS و Android متعددة المنصات مع تكاملات أصلية، ومعالجة في الخلفية، وبنية تعمل دون اتصال أولاً &mdash; ليواصل التطبيق عمله على شبكة ضعيفة. مررنا بستة من تطبيقاتنا عبر هذه الرحلة كاملة، من الفكرة الأولى حتى النشر في المتاجر.",
+        "en_d": "Cross-platform iOS and Android apps with native integrations, background processing and offline-first architecture &mdash; so the app still works on a weak connection. Seven of our own apps have been through this whole process, from first sketch to a live store listing.",
+        "ar_d": "تطبيقات iOS و Android متعددة المنصات مع تكاملات أصلية، ومعالجة في الخلفية، وبنية تعمل دون اتصال أولاً &mdash; ليواصل التطبيق عمله على شبكة ضعيفة. مررنا بسبعة من تطبيقاتنا عبر هذه الرحلة كاملة، من الفكرة الأولى حتى النشر في المتاجر.",
     },
     {
         "icon": svg('<ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>'),
@@ -514,7 +514,7 @@ def build_index():
       <div class="card">
         {L("At a glance", "لمحة سريعة", tag="h3")}
         <ul class="feature-list feature-list--glance">
-          <li>{ICON_CHECK}{L("Six apps live on the App Store and Google Play", "ستة تطبيقات منشورة على App Store و Google Play")}</li>
+          <li>{ICON_CHECK}{L("Seven apps live on the App Store and Google Play", "سبعة تطبيقات منشورة على App Store و Google Play")}</li>
           <li>{ICON_CHECK}{L("More than " + f"{installs:,}" + " downloads to date", "أكثر من " + f"{installs:,}" + " تنزيل حتى اليوم")}</li>
           <li>{ICON_CHECK}{L(f"Rated {best['rating']:.1f} out of 5 from {best['rating_count']:,} ratings", f"تقييم {best['rating']:.1f} من 5 بناءً على {best['rating_count']:,} تقييم")}</li>
           <li>{ICON_CHECK}{L(f"Publishing our own apps since {oldest_year}", f"ننشر تطبيقاتنا الخاصة منذ عام {oldest_year}")}</li>
