@@ -31,26 +31,19 @@ Refresh them any time with:
 These are your own store assets, re-downloaded from Apple's CDN rather
 than hotlinked, so the site does not depend on Apple's servers staying up.
 
-## Hero photograph
+## Hero image
 
-`hero.webp` (2000x1125, 108KB) and `hero-1200.webp` (1200x675, 36KB,
-served below 700px viewport width) are crops of:
+`hero.webp` (2000x1125) and `hero-1200.webp` (1200x675, served below 700px
+viewport width) are the studio's own hero artwork: a dusk city skyline with
+glowing network lines and floating UI/code panels, supplied by the owner
+(replaced the earlier Wikimedia CC0 cloud photograph on 2026-12-18).
 
-- **Clouds above ocean, drone view** — Wikimedia Commons, originally from
-  Unsplash.
-- **Licence: CC0 1.0 (public domain dedication).** No attribution is
-  required and commercial use is permitted. Nothing needs to appear on
-  the page.
-- Source: <https://commons.wikimedia.org/wiki/File:Clouds_above_ocean_drone_view_(Unsplash).jpg>
+It is cropped 16:9 rather than the hero's own aspect ratio: the parallax
+layer is 136% of the hero's height, so the image needs the extra vertical
+pixels to stay sharp and to travel without exposing an edge.
 
-It was chosen because it is a literal horizon at sunrise — the company
-name — in the two brand colours. It is cropped to 16:9 rather than the
-hero's own aspect ratio: the parallax layer is 136% of the hero's height,
-so the image needs the extra vertical pixels to stay sharp and to travel
-without exposing an edge.
-
-The image is dark (mean luminance ~98/255), so the hero lays a white
-veil over it and sets the copy in the heading colour.
+The left third is very dark and the right is bright, so the hero lays a
+white veil over it and sets the copy in the heading colour.
 
 The veil is deliberately a veil and not a panel: the photograph stays
 visible across the full width, softened where the copy sits and clearing

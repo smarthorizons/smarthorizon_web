@@ -302,13 +302,8 @@ html[lang="ar"] [data-lang="en"] { display: none !important; }
 .center .btn-row { justify-content: center; }
 
 /* ---------- hero ----------
-   Full-bleed photograph with a parallax layer behind the copy. The photo
-   is a horizon at sunrise: the company name, in the two brand colours.
-
-   The image is dark enough (mean luminance ~98/255) that dark text over
-   it would fail contrast, so a white scrim sits between the two. It is
-   strongest on the copy side and fades across, which keeps the page
-   reading as light rather than turning this into a dark hero. */
+   Full-bleed image with a parallax layer behind the copy. No overlay is
+   laid over the image; the copy is white with a soft shadow instead. */
 .hero {
   position: relative;
   isolation: isolate;
@@ -338,27 +333,6 @@ html[lang="ar"] [data-lang="en"] { display: none !important; }
 .hero__bg picture, .hero__bg img { inline-size: 100%; block-size: 100%; display: block; }
 .hero__bg img { object-fit: cover; object-position: 50% 55%; }
 
-/* The scrim. Direction flips under RTL so it always sits under the copy. */
-.hero::after {
-  content: "";
-  position: absolute; inset: 0; z-index: 1; pointer-events: none;
-  /* Stops tuned by sampling composited pixels behind the copy: at the
-     previous ramp the widest lede line fell to 4.05:1, under the 4.5
-     needed for body text. */
-  /* A veil, not a panel. The photograph stays visible across the whole
-     width; it is only softened where the copy sits, then clears
-     progressively toward the far side. Direction flips under RTL, so the
-     veil is always under the text. Alpha values are constrained by
-     contrast, verified against composited pixels. */
-  background: linear-gradient(var(--scrim-angle, 90deg),
-    rgba(255,255,255,.72) 0%,
-    rgba(255,255,255,.66) 28%,
-    rgba(255,255,255,.52) 50%,
-    rgba(255,255,255,.32) 72%,
-    rgba(255,255,255,.12) 88%,
-    rgba(255,255,255,.02) 100%);
-}
-[dir="rtl"] .hero { --scrim-angle: 270deg; }
 
 /* inline-size:100% is load bearing. As a grid item, .wrap's own
    margin-inline:auto suppresses stretch — an item with auto margins
@@ -368,10 +342,10 @@ html[lang="ar"] [data-lang="en"] { display: none !important; }
    same left edge as the header. */
 .hero__inner { position: relative; z-index: 2; inline-size: 100%; }
 .hero__copy { max-inline-size: 35em; }
-/* Over imagery the lede takes the heading colour rather than the body
-   grey. Even with the scrim, the darkest cloud behind the widest line
-   left body grey at 4.15:1; this lifts it to about 7:1. */
-.hero p.lede { font-size: clamp(1.01rem, 2.4vw, 1.16rem); color: var(--color-foreground); max-width: 34em; }
+/* The photograph is shown as-is, with no overlay, so the copy is set in
+   white with a soft shadow to hold up over the brighter parts of it. */
+.hero h1 { color: #fff; text-shadow: 0 2px 18px rgba(4,12,32,.55); }
+.hero p.lede { font-size: clamp(1.01rem, 2.4vw, 1.16rem); color: #fff; max-width: 34em; text-shadow: 0 1px 12px rgba(4,12,32,.65); }
 
 .eyebrow {
   display: inline-block; font-size: .82rem; font-weight: 700; letter-spacing: .07em;
@@ -381,18 +355,7 @@ html[lang="ar"] [data-lang="en"] { display: none !important; }
 }
 [dir="rtl"] .eyebrow { letter-spacing: 0; text-transform: none; }
 
-/* Narrow screens: the copy spans the full width, so the scrim becomes a
-   vertical wash rather than a horizontal one. */
 @media (max-width: 760px) {
-  /* The copy spans the full width here, so the veil runs top-to-bottom
-     instead of across. It stays heavier than the desktop ramp because
-     every line sits over the image rather than only the first half. */
-  .hero::after {
-    background: linear-gradient(180deg,
-      rgba(255,255,255,.82) 0%,
-      rgba(255,255,255,.74) 55%,
-      rgba(255,255,255,.62) 100%);
-  }
   .hero { min-block-size: 0; }
 }
 
