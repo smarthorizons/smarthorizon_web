@@ -45,13 +45,23 @@ def play_url(app):
 def legal_url(app, kind):
     """Path of an app's legal page. Older apps use flat .html files under
     /legal/<slug>/; an app can point elsewhere with "legal_urls" in
-    data/apps.json (Dietify's pages are folders, e.g. /privacy-policy/)."""
+    data/apps.json (Dietify's pages are folders, e.g. /privacy-policy/).
+    There, null means the app has no such page, and {"en": ..., "ar": ...}
+    gives each language its own address."""
     defaults = {
         "privacy": f"/legal/{app['legal_slug']}/privacy-policy.html",
         "terms": f"/legal/{app['legal_slug']}/terms-of-service.html",
         "changelog": f"/legal/{app['legal_slug']}/changelog.html",
     }
-    return (app.get("legal_urls") or {}).get(kind) or defaults.get(kind)
+    urls = app.get("legal_urls") or {}
+    return urls[kind] if kind in urls else defaults.get(kind)
+
+
+def legal_link(app, kind, en, ar):
+    url = legal_url(app, kind)
+    if isinstance(url, dict):
+        return L(f'<a href="{url["en"]}">{en}</a>', f'<a href="{url["ar"]}">{ar}</a>')
+    return f'<a href="{url}">{L(en, ar)}</a>'
 
 
 ICON_APPLE = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'
@@ -119,6 +129,11 @@ def stores(app, small=False):
         return f'''<div class="stores">
             <span class="store-badge">{ICON_APPLE}<span>{L("<small>Coming soon to the</small>App Store", "<small>قريبًا على</small>App Store")}</span></span>
             <span class="store-badge">{ICON_PLAY}<span>{L("<small>Coming soon to</small>Google Play", "<small>قريبًا على</small>Google Play")}</span></span>
+          </div>'''
+    # A TV app has no App Store version ("ios_id": null).
+    if not app.get("ios_id"):
+        return f'''<div class="stores">
+            <a class="store-badge" href="{play_url(app)}" rel="noopener">{ICON_PLAY}<span>{L("<small>Get it on</small>Google Play", "<small>احصل عليه من</small>Google Play")}</span></a>
           </div>'''
     return f'''<div class="stores">
             <a class="store-badge" href="{ios_url(app)}" rel="noopener">{ICON_APPLE}<span>{L("<small>Download on the</small>App Store", "<small>حمّل من</small>App Store")}</span></a>
@@ -233,7 +248,7 @@ def footer():
         f'        <li><a href="/apps/{a["slug"]}/">{L(a["name_en"], a["name_ar"])}</a></li>'
         for a in APPS)
     legal_links = "\n".join(
-        f'        <li><a href="{legal_url(a, "privacy")}">{L(a["name_en"], a["name_ar"])}</a></li>'
+        f'        <li>{legal_link(a, "privacy", a["name_en"], a["name_ar"])}</li>'
         for a in APPS)
     return f'''<footer class="site-footer">
   <div class="wrap">
@@ -301,8 +316,8 @@ SERVICES = [
         "icon": svg('<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18.5h2"/>'),
         "en_t": "Mobile development",
         "ar_t": "تطوير تطبيقات الجوال",
-        "en_d": "Cross-platform iOS and Android apps with native integrations, background processing and offline-first architecture &mdash; so the app still works on a weak connection. Seven of our own apps have been through this whole process, from first sketch to a live store listing.",
-        "ar_d": "تطبيقات iOS و Android متعددة المنصات مع تكاملات أصلية، ومعالجة في الخلفية، وبنية تعمل دون اتصال أولاً &mdash; ليواصل التطبيق عمله على شبكة ضعيفة. مررنا بسبعة من تطبيقاتنا عبر هذه الرحلة كاملة، من الفكرة الأولى حتى النشر في المتاجر.",
+        "en_d": "Cross-platform iOS and Android apps with native integrations, background processing and offline-first architecture &mdash; so the app still works on a weak connection. Nine of our own apps have been through this whole process, from first sketch to a live store listing.",
+        "ar_d": "تطبيقات iOS و Android متعددة المنصات مع تكاملات أصلية، ومعالجة في الخلفية، وبنية تعمل دون اتصال أولاً &mdash; ليواصل التطبيق عمله على شبكة ضعيفة. مررنا بتسعة من تطبيقاتنا عبر هذه الرحلة كاملة، من الفكرة الأولى حتى النشر في المتاجر.",
     },
     {
         "icon": svg('<ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>'),
@@ -514,7 +529,7 @@ def build_index():
       <div class="card">
         {L("At a glance", "لمحة سريعة", tag="h3")}
         <ul class="feature-list feature-list--glance">
-          <li>{ICON_CHECK}{L("Seven apps live on the App Store and Google Play", "سبعة تطبيقات منشورة على App Store و Google Play")}</li>
+          <li>{ICON_CHECK}{L("Nine apps live on the App Store and Google Play", "تسعة تطبيقات منشورة على App Store و Google Play")}</li>
           <li>{ICON_CHECK}{L("More than " + f"{installs:,}" + " downloads to date", "أكثر من " + f"{installs:,}" + " تنزيل حتى اليوم")}</li>
           <li>{ICON_CHECK}{L(f"Rated {best['rating']:.1f} out of 5 from {best['rating_count']:,} ratings", f"تقييم {best['rating']:.1f} من 5 بناءً على {best['rating_count']:,} تقييم")}</li>
           <li>{ICON_CHECK}{L(f"Publishing our own apps since {oldest_year}", f"ننشر تطبيقاتنا الخاصة منذ عام {oldest_year}")}</li>
@@ -560,10 +575,10 @@ def build_apps_index():
       <span class="eyebrow">{L("Our own products", "منتجاتنا الخاصة")}</span>
       {L("Apps we build and publish", "تطبيقات نبنيها وننشرها", tag="h2")}
       {L("Every one of these is live on the App Store and Google Play, maintained by the same team that takes on client work."
-         if all(a.get("released") for a in APPS) else
+         if all(a.get("released") and a.get("ios_id") for a in APPS) else
          "Built, published and maintained by the same team that takes on client work.",
          "كل تطبيق من هذه التطبيقات منشور على App Store و Google Play، ويصونه الفريق نفسه الذي ينفّذ مشاريع العملاء."
-         if all(a.get("released") for a in APPS) else
+         if all(a.get("released") and a.get("ios_id") for a in APPS) else
          "نبنيها وننشرها ويصونها الفريق نفسه الذي ينفّذ مشاريع العملاء.", tag="p")}
     </div>
     <div class="grid grid--4" data-reveal-group>
@@ -603,6 +618,8 @@ def build_apps_index():
 #                       the top of the page, and "sameAs" in the JSON-LD
 #   description_en/_ar  meta description (default: summary cut at 180)
 #   screenshot_alts_en  alt text per screenshot (default: "<name> screenshot N")
+#   screenshots_wide    true for landscape screenshots (a TV app)
+#   operating_system    JSON-LD value (default: "iOS, Android")
 
 def note_p(en, ar):
     return L(en, ar, tag="p").replace(
@@ -690,14 +707,15 @@ def support_section(app):
     if not s:
         return ""
     email = s["email"]
-    links = [(legal_url(app, "privacy"), "Privacy policy", "سياسة الخصوصية")]
+    links = [("privacy", "Privacy policy", "سياسة الخصوصية")]
     if app.get("has_terms"):
-        links.append((legal_url(app, "terms"), "Terms of use", "شروط الاستخدام"))
+        links.append(("terms", "Terms of use", "شروط الاستخدام"))
     if legal_url(app, "delete_account"):
-        links.append((legal_url(app, "delete_account"), "Delete your account", "حذف حسابك"))
-    links.append((legal_url(app, "changelog"), "Version history", "سجل الإصدارات"))
-    link_items = "\n".join(f'          <li><a href="{href}">{L(en, ar)}</a></li>'
-                           for href, en, ar in links)
+        links.append(("delete_account", "Delete your account", "حذف حسابك"))
+    if legal_url(app, "changelog"):
+        links.append(("changelog", "Version history", "سجل الإصدارات"))
+    link_items = "\n".join(f'          <li>{legal_link(app, kind, en, ar)}</li>'
+                           for kind, en, ar in links)
     faq = "\n".join(f'''      <article class="card">
         {L(q['en_q'], q['ar_q'], tag="h4")}
         {L(q['en_a'], q['ar_a'], tag="p")}
@@ -741,10 +759,12 @@ def support_section(app):
 def build_app_page(app):
     slug = app["slug"]
     alts = app.get("screenshot_alts_en") or []
+    wide = app.get("screenshots_wide")
+    shot_width = 480 if wide else 250
     shots = "\n".join(
         f'      <img src="/assets/apps/{slug}/screenshot-{i}.webp" '
         f'alt="{alts[i - 1] if i <= len(alts) else app["name_en"] + " screenshot " + str(i)}"'
-        f'{img_size(f"/assets/apps/{slug}/screenshot-{i}.webp", 250)} loading="lazy">'
+        f'{img_size(f"/assets/apps/{slug}/screenshot-{i}.webp", shot_width)} loading="lazy">'
         for i in range(1, app["screenshots"] + 1))
 
     feats = "\n".join(
@@ -756,7 +776,7 @@ def build_app_page(app):
         "@type": "SoftwareApplication",
         "name": app["name_en"],
         "alternateName": app.get("store_name") or app["name_ar"],
-        "operatingSystem": "iOS, Android",
+        "operatingSystem": app.get("operating_system", "iOS, Android"),
         "applicationCategory": "MobileApplication",
         "url": f"{SITE}/apps/{slug}/",
         "image": f"{SITE}/assets/apps/{slug}/icon.png",
@@ -766,7 +786,7 @@ def build_app_page(app):
     }
     site = app.get("website")
     if site:
-        ld["sameAs"] = [site["url_en"], ios_url(app), play_url(app)]
+        ld["sameAs"] = [site["url_en"], *([ios_url(app)] if app.get("ios_id") else []), play_url(app)]
     if (app.get("rating_count") or 0) >= 50:
         ld["aggregateRating"] = {
             "@type": "AggregateRating",
@@ -774,12 +794,13 @@ def build_app_page(app):
             "ratingCount": app["rating_count"],
         }
 
-    legal_links = f'<a href="{legal_url(app, "privacy")}">{L("Privacy policy", "سياسة الخصوصية")}</a>'
+    legal_links = legal_link(app, "privacy", "Privacy policy", "سياسة الخصوصية")
     if app.get("has_terms"):
-        legal_links += f' &nbsp;&middot;&nbsp; <a href="{legal_url(app, "terms")}">{L("Terms of use", "شروط الاستخدام")}</a>'
+        legal_links += ' &nbsp;&middot;&nbsp; ' + legal_link(app, "terms", "Terms of use", "شروط الاستخدام")
     if legal_url(app, "delete_account"):
-        legal_links += f' &nbsp;&middot;&nbsp; <a href="{legal_url(app, "delete_account")}">{L("Delete your account", "حذف حسابك")}</a>'
-    legal_links += f' &nbsp;&middot;&nbsp; <a href="{legal_url(app, "changelog")}">{L("Version history", "سجل الإصدارات")}</a>'
+        legal_links += ' &nbsp;&middot;&nbsp; ' + legal_link(app, "delete_account", "Delete your account", "حذف حسابك")
+    if legal_url(app, "changelog"):
+        legal_links += ' &nbsp;&middot;&nbsp; ' + legal_link(app, "changelog", "Version history", "سجل الإصدارات")
 
     about_more = "".join(
         f"\n        {L(en, ar, tag='p')}"
@@ -846,7 +867,7 @@ def build_app_page(app):
   <div class="wrap">
     {L("Screenshots", "لقطات الشاشة", tag="h2")}
     {L("Scroll sideways to see more.", "مرّر جانبياً لرؤية المزيد.", tag="p")}
-    <div class="shots" data-reveal>
+    <div class="shots{' shots--wide' if wide else ''}" data-reveal>
 {shots}
     </div>
   </div>
@@ -905,7 +926,8 @@ def build_404():
 
 def build_sitemap():
     urls = ["/", "/apps/"] + [f"/apps/{a['slug']}/" for a in APPS]
-    urls += [legal_url(a, "privacy") for a in APPS]
+    # Only pages of this site: some policies live on the app's own site.
+    urls += [u for u in (legal_url(a, "privacy") for a in APPS) if isinstance(u, str)]
     body = "\n".join(
         f'  <url>\n    <loc>{SITE}{u}</loc>\n'
         f'    <changefreq>{"monthly" if u.startswith("/legal") else "weekly"}</changefreq>\n'

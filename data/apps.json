@@ -175,10 +175,10 @@
       "summary_en": "Know exactly when your masjid prays. MasjidNexus shows the adhan and iqama times your masjid sets, not just calculated prayer times, along with its Jumu'ah, announcements and events.",
       "summary_ar": "اعرف متى يصلّي مسجدك بالضبط. يعرض MasjidNexus أوقات الأذان والإقامة التي يحددها مسجدك، لا مواقيت الصلاة المحسوبة فقط، مع صلاة الجمعة والإعلانات والأنشطة.",
       "about_more_en": [
-        "For masjids, MasjidNexus is also the prayer times display on their TV screens, and the admin portal where they set their times and announcements once for every screen and phone. See how it works at <a href=\"https://masjidnexus.com/en/\">masjidnexus.com</a>."
+        "For masjids, MasjidNexus is also <a href=\"/apps/masjidnexus-tv/\">the prayer times display</a> on their TV screens, and <a href=\"/apps/masjidnexus-admin/\">the admin portal</a> where they set their times and announcements once for every screen and phone. See how it works at <a href=\"https://masjidnexus.com/en/\">masjidnexus.com</a>."
       ],
       "about_more_ar": [
-        "وللمساجد، MasjidNexus هو أيضًا شاشة مواقيت الصلاة على التلفاز، وبوابة الإدارة التي يضبط فيها المسجد مواقيته وإعلاناته مرة واحدة لكل الشاشات والهواتف. تعرّف على طريقة عمله على <a href=\"https://masjidnexus.com/ar/\">masjidnexus.com</a>."
+        "وللمساجد، MasjidNexus هو أيضًا <a href=\"/apps/masjidnexus-tv/\">شاشة مواقيت الصلاة على التلفاز</a>، و<a href=\"/apps/masjidnexus-admin/\">بوابة الإدارة</a> التي يضبط فيها المسجد مواقيته وإعلاناته مرة واحدة لكل الشاشات والهواتف. تعرّف على طريقة عمله على <a href=\"https://masjidnexus.com/ar/\">masjidnexus.com</a>."
       ],
       "features_en": [
         "Adhan and iqama times set by your masjid",
@@ -219,6 +219,157 @@
       ],
       "released": "2026-12-12",
       "accent": "#185FA5",
+      "last_updated": "2026-12-12",
+      "version": "1.0.0"
+    },
+    {
+      "slug": "masjidnexus-admin",
+      "name_en": "MasjidNexus Admin",
+      "name_ar": "MasjidNexus Admin",
+      "website": {
+        "label": "masjidnexus.com",
+        "url_en": "https://masjidnexus.com/en/features/admin-portal/",
+        "url_ar": "https://masjidnexus.com/ar/features/admin-portal/"
+      },
+      "tagline_en": "Run your masjid from your phone.",
+      "tagline_ar": "أدِر مسجدك من هاتفك.",
+      "description_en": "The app for the admins of masjids that use MasjidNexus: prayer and iqama times, TV screens, announcements and events, all from your phone.",
+      "description_ar": "تطبيق القائمين على المساجد التي تستخدم MasjidNexus: مواقيت الصلاة والإقامة، وشاشات المسجد، والإعلانات والأنشطة، كلها من هاتفك.",
+      "summary_en": "Run your masjid's prayer times, TV screens and announcements from your phone or iPad. MasjidNexus Admin is the app for the admins of masjids that use MasjidNexus: every change reaches your masjid's screens, and the MasjidNexus app on your congregation's phones, at once.",
+      "summary_ar": "أدِر مواقيت الصلاة في مسجدك وشاشاته وإعلاناته من iPad أو من هاتفك. MasjidNexus Admin هو تطبيق القائمين على المساجد التي تستخدم MasjidNexus: يصل كل تغيير فورًا إلى شاشات مسجدك، وإلى تطبيق MasjidNexus على هواتف المصلين.",
+      "about_more_en": [
+        "It works with <a href=\"/apps/masjidnexus-tv/\">MasjidNexus TV</a>, the prayer times display for your masjid's screens, and the free <a href=\"/apps/masjidnexus/\">MasjidNexus</a> app for your congregation.",
+        "The app is in 37 languages, and you sign in with your MasjidNexus admin account. See how it works at <a href=\"https://masjidnexus.com/en/\">masjidnexus.com</a>."
+      ],
+      "about_more_ar": [
+        "ويعمل مع <a href=\"/apps/masjidnexus-tv/\">MasjidNexus TV</a>، شاشة مواقيت الصلاة في مسجدك، ومع تطبيق <a href=\"/apps/masjidnexus/\">MasjidNexus</a> المجاني للمصلين.",
+        "التطبيق متوفر بـ 37 لغة، وتسجّل الدخول إليه بحساب المسؤول في MasjidNexus. تعرّف على طريقة عمله على <a href=\"https://masjidnexus.com/ar/\">masjidnexus.com</a>."
+      ],
+      "features_en": [
+        "Iqama at a fixed time, or a set number of minutes after the adhan",
+        "Screens you design by drag and drop, with a live preview",
+        "Announcements in two languages, with dates and notifications",
+        "Jumu'ah, Taraweeh, activities and lectures",
+        "Monthly, yearly and Ramadan timetables as PDF",
+        "Choose what your admins can change, and see who changed what"
+      ],
+      "features_ar": [
+        "إقامة في وقت ثابت، أو بعد الأذان بعدد من الدقائق تحدده",
+        "شاشات تصمّمها بالسحب والإفلات، مع معاينة مباشرة",
+        "إعلانات بلغتين، مع التواريخ والإشعارات",
+        "الجمعة والتراويح والأنشطة والمحاضرات",
+        "جداول المواقيت الشهرية والسنوية وجدول رمضان بصيغة PDF",
+        "اختر ما يمكن للمسؤولين تغييره، واعرف من غيّر ماذا"
+      ],
+      "category_en": "Business",
+      "category_ar": "أعمال",
+      "ios_id": "6841293678",
+      "android_id": "co.smarthorizon.prayers.portal",
+      "legal_slug": "masjidnexus-admin",
+      "legal_urls": {
+        "privacy": {
+          "en": "https://masjidnexus.com/en/privacy/",
+          "ar": "https://masjidnexus.com/ar/privacy/"
+        },
+        "terms": {
+          "en": "https://masjidnexus.com/en/terms/",
+          "ar": "https://masjidnexus.com/ar/terms/"
+        },
+        "delete_account": {
+          "en": "https://masjidnexus.com/en/delete-account/",
+          "ar": "https://masjidnexus.com/ar/delete-account/"
+        },
+        "changelog": null
+      },
+      "has_terms": true,
+      "rating": 0,
+      "rating_count": 0,
+      "screenshots": 6,
+      "screenshot_alts_en": [
+        "Your masjid, from your phone: times, screens and news in one app",
+        "Change an iqama time in seconds: it reaches every screen and phone at once",
+        "Design your masjid's screens, with a live preview, a draft and Publish",
+        "Post announcements in two languages, with dates, pinning and notifications",
+        "Jumu'ah and Taraweeh, up to three sessions each",
+        "A team with its own access: choose what each role can change"
+      ],
+      "released": "2026-12-12",
+      "accent": "#10324A",
+      "last_updated": "2026-12-12",
+      "version": "1.0.0"
+    },
+    {
+      "slug": "masjidnexus-tv",
+      "name_en": "MasjidNexus TV",
+      "name_ar": "MasjidNexus TV",
+      "store_name": "MasjidNexus TV: Prayer Times",
+      "website": {
+        "label": "masjidnexus.com",
+        "url_en": "https://masjidnexus.com/en/features/tv-display/",
+        "url_ar": "https://masjidnexus.com/ar/features/tv-display/"
+      },
+      "tagline_en": "Your masjid's prayer times on any TV.",
+      "tagline_ar": "مواقيت الصلاة في مسجدك على أي تلفاز.",
+      "description_en": "Turn any TV into your masjid's prayer times display: adhan and iqama times, countdowns and announcements. For Android TV and Google TV.",
+      "description_ar": "حوّل أي تلفاز إلى شاشة مواقيت الصلاة في مسجدك: أوقات الأذان والإقامة، والعدّ التنازلي، والإعلانات. يعمل على Android TV و Google TV.",
+      "summary_en": "Turn any TV into your masjid's prayer times display. MasjidNexus TV runs on any Android TV or Google TV and shows your adhan and iqama times, with a countdown to every prayer. Enter your 6-digit Masjid ID, and your times appear.",
+      "summary_ar": "حوّل أي تلفاز إلى شاشة مواقيت الصلاة في مسجدك. يعمل MasjidNexus TV على أي جهاز Android TV أو Google TV، ويعرض أوقات الأذان والإقامة مع عدّ تنازلي لكل صلاة. أدخِل رمز مسجدك المكوّن من 6 أرقام، فتظهر مواقيتك.",
+      "about_more_en": [
+        "MasjidNexus TV is for masjids that use MasjidNexus. You set the times, the announcements and the design of each screen in <a href=\"/apps/masjidnexus-admin/\">MasjidNexus Admin</a> or on the web, and every change reaches the screen straight away. See how it works at <a href=\"https://masjidnexus.com/en/\">masjidnexus.com</a>."
+      ],
+      "about_more_ar": [
+        "MasjidNexus TV مخصّص للمساجد التي تستخدم MasjidNexus. تضبط المواقيت والإعلانات وتصميم كل شاشة في <a href=\"/apps/masjidnexus-admin/\">MasjidNexus Admin</a> أو على الويب، فيصل كل تغيير إلى الشاشة فورًا. تعرّف على طريقة عمله على <a href=\"https://masjidnexus.com/ar/\">masjidnexus.com</a>."
+      ],
+      "features_en": [
+        "Adhan and iqama times, in a table or as cards",
+        "A countdown to the next adhan, then to the iqama",
+        "Announcements, Quran verses, hadith and your own pictures",
+        "Jumu'ah, Taraweeh, Suhoor, Iftar and Eid prayer times",
+        "Keeps showing your times when the internet is down",
+        "Landscape or portrait, in 37 languages"
+      ],
+      "features_ar": [
+        "أوقات الأذان والإقامة في جدول أو في بطاقات",
+        "عدّ تنازلي للأذان القادم ثم للإقامة",
+        "الإعلانات وآيات القرآن الكريم والأحاديث وصورك",
+        "مواعيد الجمعة والتراويح والسحور والإفطار وصلاة العيد",
+        "يواصل عرض مواقيتك حتى عند انقطاع الإنترنت",
+        "عرض أفقي أو عمودي، بـ 37 لغة"
+      ],
+      "category_en": "Lifestyle",
+      "category_ar": "نمط الحياة",
+      "ios_id": null,
+      "android_id": "co.smarthorizon.prayers.masjid",
+      "operating_system": "Android TV, Google TV",
+      "legal_slug": "masjidnexus-tv",
+      "legal_urls": {
+        "privacy": {
+          "en": "https://masjidnexus.com/en/privacy/",
+          "ar": "https://masjidnexus.com/ar/privacy/"
+        },
+        "terms": {
+          "en": "https://masjidnexus.com/en/terms/",
+          "ar": "https://masjidnexus.com/ar/terms/"
+        },
+        "changelog": null
+      },
+      "has_terms": true,
+      "rating": 0,
+      "rating_count": 0,
+      "screenshots": 8,
+      "screenshots_wide": true,
+      "screenshot_alts_en": [
+        "A prayer hall screen with the adhan and iqama times, the clock and the next prayer",
+        "The countdown to the iqama fills the screen",
+        "A Friday screen with both Jumu'ah times",
+        "A Ramadan screen with Suhoor, Iftar and Taraweeh times",
+        "The prayer times beside a Quran verse",
+        "Prayer times as cards, with a clock and the last third of the night",
+        "A light design with an analogue clock and the prayer times",
+        "The rak'ah tracker during Asr, at rak'ah 3 of 4"
+      ],
+      "released": "2026-12-12",
+      "accent": "#2E86C1",
       "last_updated": "2026-12-12",
       "version": "1.0.0"
     },

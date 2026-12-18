@@ -62,7 +62,9 @@ def main():
     args = ap.parse_args()
 
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
-    by_id = {a["ios_id"]: a for a in catalog["apps"]}
+    # Apps with no "ios_id" are only on Google Play: their icon and
+    # screenshots are added by hand.
+    by_id = {a["ios_id"]: a for a in catalog["apps"] if a.get("ios_id")}
 
     url = (f"https://itunes.apple.com/lookup?id={ARTIST_ID}"
            f"&entity=software&limit=200&country={COUNTRY}")
@@ -120,7 +122,7 @@ def main():
         except Exception as exc:
             print(f"  {app['slug']}: lookup failed ({exc}) -- keeping existing value")
 
-    missing = [a["slug"] for a in catalog["apps"] if a["slug"] not in seen]
+    missing = [a["slug"] for a in by_id.values() if a["slug"] not in seen]
     if missing:
         print(f"! Not found on the App Store: {', '.join(missing)}")
 

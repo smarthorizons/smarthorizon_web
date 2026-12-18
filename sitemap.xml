@@ -36,6 +36,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.smarthorizon.co/apps/masjidnexus-admin/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.smarthorizon.co/apps/masjidnexus-tv/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.smarthorizon.co/apps/dietify/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

@@ -475,10 +475,11 @@ html[lang="ar"] [data-lang="en"] { display: none !important; }
   scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
 }
 .shots img {
-  inline-size: 250px; flex: none; border-radius: var(--radius-lg); scroll-snap-align: start;
+  inline-size: 250px; block-size: auto; flex: none; border-radius: var(--radius-lg); scroll-snap-align: start;
   border: 1px solid var(--color-border); box-shadow: var(--shadow-md);
   transition: transform var(--dur-ui) var(--ease-out-1), box-shadow var(--dur-ui) var(--ease-out-1);
 }
+.shots--wide img { inline-size: 480px; border-radius: var(--radius-sm); }
 .shots img:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
 
 .feature-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 26px; }
@@ -562,6 +563,7 @@ h1, h2, h3, .section-head p, .cta p { text-wrap: balance; }
   .card { padding: var(--space-lg) var(--space-md); }
   .app-hero .app-icon { inline-size: 84px; block-size: 84px; border-radius: 19px; }
   .shots img { inline-size: 210px; }
+  .shots--wide img { inline-size: min(300px, 80vw); }
   .stat__num { font-size: 1.7rem; }
 }
 
