@@ -1,14 +1,14 @@
 {
   "privacy_policy": {
-    "version": "2026-11-20",
-    "date": "2026-11-20T10:00:00Z",
-    "hash": "sha256:97178a988d58ba8703d0a8d0d3982f988f8dc845673fc452cee8bf3440df3827",
+    "version": "2026-12-19",
+    "date": "2026-12-19T10:00:00Z",
+    "hash": "sha256:2ec3954f30b013314e814507149f349ea9a4931840e60067f2711481b2d65299",
     "requires_reacceptance": false
   },
   "terms_of_service": {
-    "version": "2026-11-20",
-    "date": "2026-11-20T10:00:00Z",
-    "hash": "sha256:8202df27b480a98852b7357ecbeca9dde5ab8d35d76f67cf66f51c94aa691b85",
+    "version": "2026-12-19",
+    "date": "2026-12-19T10:00:00Z",
+    "hash": "sha256:300c6735a830dc1af35005cf91998aa81c979d387ed5dc2525dc928204b4b0a3",
     "requires_reacceptance": false
   }
 }
