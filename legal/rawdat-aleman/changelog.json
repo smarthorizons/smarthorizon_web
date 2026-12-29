@@ -1,8 +1,16 @@
 {
   "privacy_policy": {
-    "current_version": "2026-02-19",
+    "current_version": "2026-12-29",
     "current_url": "https://smarthorizon.co/legal/rawdat-aleman/privacy-policy.html",
     "versions": [
+      {
+        "version": "2026-12-29",
+        "date": "2026-12-29T10:00:00Z",
+        "url": "https://smarthorizon.co/legal/rawdat-aleman/versions/privacy/2026-12-29.html",
+        "changes_summary": "Says what the contact form sends (your name, email address, message and device details) and that EmailJS delivers it. Adds that audio downloads come from Google Drive, and that analytics count reminders being opened but not which ones.",
+        "is_material_change": true,
+        "requires_reacceptance": false
+      },
       {
         "version": "2026-02-19",
         "date": "2026-02-19T10:00:00Z",
